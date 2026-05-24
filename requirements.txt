@@ -1,0 +1,11 @@
+pandas
+numpy
+lightgbm
+joblib
+optuna
+scikit-learn
+typer
+rich
+requests
+openpyxl
+pyarrow
